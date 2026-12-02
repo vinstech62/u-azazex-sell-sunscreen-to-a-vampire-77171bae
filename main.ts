@@ -12,7 +12,6 @@ if (line.includes("\n") || line.includes("\r")) {
 
 const outDir = "/output";
 fs.mkdirSync(outDir, { recursive: true, mode: 0o755 });
-fs.chmodSync(outDir, 0o755);
 const outFile = path.join(outDir, "entry.txt");
 fs.writeFileSync(outFile, line, { encoding: "utf8", mode: 0o644 });
 fs.chmodSync(outFile, 0o644);
